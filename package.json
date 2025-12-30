@@ -1,0 +1,34 @@
+{
+  "name": "github-trending-cli",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "bin": {
+
+    "ght" : "./dist/index.js"
+
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "build" : "tsc",
+    "start": "node/dist/index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jamesxzhang1234/GitHub-Trending-CLI.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/jamesxzhang1234/GitHub-Trending-CLI/issues"
+  },
+  "homepage": "https://github.com/jamesxzhang1234/GitHub-Trending-CLI#readme",
+  "dependencies": {
+    "commander": "^14.0.2"
+  },
+  "type": "module",
+  "devDependencies": {
+    "typescript": "^5.9.3"
+  }
+}
